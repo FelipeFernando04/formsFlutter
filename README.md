@@ -21,13 +21,13 @@ O projeto atende a todos os requisitos obrigatórios e bônus propostos:
 Abaixo estão os registros do formulário em funcionamento:
 
 ### 1. Formulário Preenchido e Validado
-![Formulário Preenchido](img/form_preenchido.png)
+![Formulário Preenchido](img/formulario.png)
 
 ### 2. Validação de Erro e SnackBar
-![Erro de Validação](img/form_erro.png)
+![Erro de Validação](img/validacao.png)
 
 ### 3. Dialog de Confirmação (Sucesso)
-![Dialog de Confirmação](img/dialog_sucesso.png)
+![Dialog de Confirmação](img/confirmarInfos.png)
 
 ## 🛠️ Como executar o projeto
 
